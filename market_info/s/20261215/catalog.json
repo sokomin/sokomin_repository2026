@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "server": "s",
+  "date": "20261215",
+  "items": [
+    {
+      "id": "4cc860a6b18e3d047cea42d1",
+      "item_key": "d0982676e706",
+      "item_id": 14174,
+      "name": "エンシェントガーディアン",
+      "display_name": "エンシェントガーディアン",
+      "item_type": "ネックレス",
+      "price": {
+        "amount": 10,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "bf219c549150bc0e46a97b3f9836da2dcdb96c96d0e12d35d6d6ef9ff058a1b7"
+    },
+    {
+      "id": "b2fe375992421cbe37424ea3",
+      "item_key": "39c7669b5d09",
+      "item_id": 14332,
+      "name": "グラビティアンカー",
+      "display_name": "憎悪で覆われた グラビティアンカー",
+      "item_type": "アンカー",
+      "price": {
+        "amount": 1,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 1,
+      "variant_key": "1ed299225ec74c4ae9669bf2eebbae9c83467a2a635f4e73ae27284a58315e6d"
+    },
+    {
+      "id": "31860707e67e2a000c032806",
+      "item_key": "27506b2beca2",
+      "item_id": 14200,
+      "name": "コモンソード",
+      "display_name": "うごめく コモンソード",
+      "item_type": "片手剣",
+      "price": {
+        "amount": 5,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 4,
+      "variant_key": "c9130fb77b06f637f92416ec9768925d69e01177e473187e21f92c3dca6d5ecd"
+    },
+    {
+      "id": "9a03147a75ac002988454761",
+      "item_key": "02f46bd60278",
+      "item_id": 14287,
+      "name": "ダブルサイズ",
+      "display_name": "心を壊す ダブルサイズ",
+      "item_type": "鎌",
+      "price": {
+        "amount": 5,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 4,
+      "variant_key": "355b217e5d6dc7576c55abc070c4a62d303b15698ee168095584d626dccc3b8e"
+    },
+    {
+      "id": "299d475a841a1357a944ad64",
+      "item_key": "8ee871c8770e",
+      "item_id": 343,
+      "name": "ヒーローズプルーフ",
+      "display_name": "[最大HP効率Lv5][最大HP効率Lv5][最大HP効率Lv5]ヒーローズプルーフ",
+      "item_type": "マント",
+      "price": {
+        "amount": 75,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "3613d083f1092a86470c4b716286bb8d0b7df698a7a7676b238f22176fe66299"
+    },
+    {
+      "id": "9c7797ba28c8fed8168b9c96",
+      "item_key": "aad4c268e3a1",
+      "item_id": 14353,
+      "name": "フェザードヘルメット",
+      "display_name": "切り裂く フェザードヘルメット",
+      "item_type": "ヘルメット",
+      "price": {
+        "amount": 1,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 1,
+      "variant_key": "04db8dfc152f6e6d1229b39079c425fac384e6909b090bc8b3ceb864eaa7d3fd"
+    },
+    {
+      "id": "5165009a41be1c4fa260e992",
+      "item_key": "5035957914bb",
+      "item_id": 14260,
+      "name": "ブレスナックル",
+      "display_name": "描写できない ブレスナックル",
+      "item_type": "格闘武器",
+      "price": {
+        "amount": 1,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 1,
+      "variant_key": "943036510a973f77971792e1e2743d9fa01e25cd0be1025cbd56ce7acc77a511"
+    },
+    {
+      "id": "42a79d859a7ef4cd1f70e214",
+      "item_key": "dc61f9cd28ff",
+      "item_id": 344,
+      "name": "ホワイトオーラ",
+      "display_name": "[最大HP効率Lv5][覇気の]ホワイトオーラ (+5)",
+      "item_type": "マント",
+      "price": {
+        "amount": 6,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 5,
+      "complex": true,
+      "opened": null,
+      "available": null,
+      "variant_key": "bd6d7e9376b45083cbdb7e4913b32b18b225a3d2756fe2653158638c180ac859"
+    },
+    {
+      "id": "1c30086daf6bd915ed074398",
+      "item_key": "6818e71c0d34",
+      "item_id": 14326,
+      "name": "レッドジェム",
+      "display_name": "光栄な レッドジェム",
+      "item_type": "錬金石",
+      "price": {
+        "amount": 5,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 1,
+      "variant_key": "5b16bcf4aa13a6830c4f3cc3d5ad4ebf2e08a171de3fc773a6c43e660d8e48c1"
+    },
+    {
+      "id": "611c66a93291f554a4f6dc30",
+      "item_key": "fc104a6da190",
+      "item_id": 11938,
+      "name": "ロスメルアーマー",
+      "display_name": "[健康Lv3][全属性抵抗Lv1][最大CPLv1]ロスメルアーマー",
+      "item_type": "共用鎧",
+      "price": {
+        "amount": 10,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "39a583932a8ca636d0ba4c57f98bf0879254c88eb4cf3e9df9e0a14cdffdfc01"
+    },
+    {
+      "id": "fa13f7cf1a0d785b4004d366",
+      "item_key": "0f010fd5b252",
+      "item_id": 5248,
+      "name": "太極リング[Nx]",
+      "display_name": "[運比率上昇Lv2][運比率上昇Lv2][運比率上昇Lv2]太極リング[Nx]",
+      "item_type": "リング",
+      "price": {
+        "amount": 820,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 1,
+      "available": 3,
+      "variant_key": "167e1011ebd7c10186493fe35a5f0ad40e648ce114bab72920e5cd480a02c3e2"
+    },
+    {
+      "id": "e10b13bccd9f0dbf4995fb74",
+      "item_key": "ef2344f7d870",
+      "item_id": 5248,
+      "name": "太極リング[Nx]",
+      "display_name": "[知識比率上昇Lv2][知識比率上昇Lv2][知識比率上昇Lv2]太極リング[Nx]",
+      "item_type": "リング",
+      "price": {
+        "amount": 785,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 1,
+      "variant_key": "d762d46c3e3c1b4ca6efe1b107625bd83e87470bff5cdba45f311df2abadeb2e"
+    },
+    {
+      "id": "306377e4938d7e40700a8759",
+      "item_key": "753a2e93164b",
+      "item_id": 14177,
+      "name": "漆黒ノ闇",
+      "display_name": "漆黒ノ闇",
+      "item_type": "グローブ",
+      "price": {
+        "amount": 10,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "55a1d9fedcff28a656bdf5b52ae6c9fc01ad32c705a42a33928c83991a5f204c"
+    },
+    {
+      "id": "918dc742ac89905b31b5b9ea",
+      "item_key": "a28b469fc4a5",
+      "item_id": 9282,
+      "name": "煉獄石",
+      "display_name": "[攻撃速度増強]煉獄石",
+      "item_type": "錬金石",
+      "price": {
+        "amount": 1,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "3239729cc25eafe99ccc072324a0590e2210b7732bc771a226d2d82c4d33bad4"
+    },
+    {
+      "id": "6c0ffb4b824d5c0caea2a31c",
+      "item_key": "a9e44603b66c",
+      "item_id": 14173,
+      "name": "猫耳の兜",
+      "display_name": "猫耳の兜",
+      "item_type": "ヘルメット",
+      "price": {
+        "amount": 10,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "1889036d7d0b298889e0a2b9b67d3d54239b9e2b57817ffd1c5b757a74adeba3"
+    },
+    {
+      "id": "1818d7978bca1724c1f45ff6",
+      "item_key": "a594fcc4bdbc",
+      "item_id": 2458,
+      "name": "精霊王の冠",
+      "display_name": "[フリーズLv2][最大HP効率Lv4]精霊王の冠",
+      "item_type": "冠",
+      "price": {
+        "amount": 10,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "0eadb09fbb52633eae59bb19050b0af72b56a5ca6c239c4c400208bacff0ce3a"
+    },
+    {
+      "id": "5758c3e76a98f0495a5ed3f8",
+      "item_key": "33fde0ad102e",
+      "item_id": 5200,
+      "name": "精霊王の冠[Nx]",
+      "display_name": "[忍耐の][忍耐の][知識比率上昇Lv2]精霊王の冠[Nx] (+7)",
+      "item_type": "冠",
+      "price": {
+        "amount": 350,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 7,
+      "complex": true,
+      "opened": 1,
+      "available": 3,
+      "variant_key": "670fbb7e272d221fdeef0f3e81b491ec830fc4b35319352786bc99fc6b07cd46"
+    },
+    {
+      "id": "5ed74346c2a8d52db5b448b8",
+      "item_key": "f02f8ec8efb7",
+      "item_id": 14386,
+      "name": "色褪せたブレスレット",
+      "display_name": "奇怪に歪んだ 色褪せたブレスレット",
+      "item_type": "ブレスレット",
+      "price": {
+        "amount": 5,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": true,
+      "opened": 0,
+      "available": 4,
+      "variant_key": "cc01adc04aef03864426127701cd86a42c19b16a1239860aaea91d463e568341"
+    },
+    {
+      "id": "2ac88b87483a33ab035393a8",
+      "item_key": "4bf60cc4b71f",
+      "item_id": 14172,
+      "name": "雷神の鎧",
+      "display_name": "雷神の鎧",
+      "item_type": "共用鎧",
+      "price": {
+        "amount": 10,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "4d1e883eb66ac6a9a417437ca40246a1ae137ff037bd5bc1b3270f07d6f4d914"
+    },
+    {
+      "id": "e6e02b49db7566e6030b82c6",
+      "item_key": "0e41751a02c0",
+      "item_id": 2494,
+      "name": "黄金ブーツ",
+      "display_name": "黄金ブーツ",
+      "item_type": "ブーツ",
+      "price": {
+        "amount": 1,
+        "currency": "ingot"
+      },
+      "quantity": 1,
+      "smelting_level": 0,
+      "complex": false,
+      "opened": null,
+      "available": null,
+      "variant_key": "22f8cd7af03a672b591c5914e6366566164495fa39fe5cdda21598fb6959fe1c"
+    }
+  ]
+}
