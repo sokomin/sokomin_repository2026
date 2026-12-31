@@ -1,0 +1,47 @@
+#archive #prices{width:100%;table-layout:fixed;border-collapse:collapse;background:#fffdf7;text-align:right;font-size:15px}
+#prices th,#prices td{padding:9px 8px;border-bottom:1px solid #d5c8ad;vertical-align:middle;text-align:right;overflow-wrap:anywhere}
+#prices th:first-child{width:43%;text-align:left}
+#prices thead th{background:#66441f;color:white}
+#prices tbody th{font-weight:400}
+#prices tbody tr{cursor:pointer}
+#prices tbody tr:nth-child(even){background:#f6f1e5}
+#prices tbody tr:hover,#prices tbody tr:focus-within{background:#ffeebc}
+#archive #prices button{min-height:0;display:block;text-align:left;padding:0;color:#413216;background:none;border:0;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;font-weight:bold}
+#archive #prices small{display:block;color:#725e41;font-size:13px;margin-top:3px}
+#archive #sources button{padding:6px 2px;line-height:1.4}
+#archive .day{display:grid;grid-template-columns:1fr auto;gap:2px 8px;border-bottom:1px solid #cbbd9e;padding:10px 0}
+#archive .day b{grid-column:1/-1;overflow-wrap:anywhere}
+#archive .day strong{color:#773710}
+@media(max-width:560px){
+ #archive{padding:16px 10px}
+ #archive #prices,#archive #prices button{font-size:14px}
+ #archive #prices small{font-size:12px}
+ #prices th:first-child{width:41%}
+ #archive #prices button{text-wrap:balance}
+ #prices th,#prices td{padding:8px 3px}
+ #archive #sources{gap:4px}
+ #archive #sources button{font-size:13px}
+}
+@media(max-width:620px){
+ #archive #prices,#prices tbody,#prices thead{display:block}
+ #prices thead{position:sticky;top:0;z-index:1}
+ #prices tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ #prices th:first-child{width:auto;grid-column:1/-1}
+ #prices thead th:first-child{position:absolute;clip-path:inset(100%);padding:0}
+ #prices tbody th{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border:0;padding:8px 6px 0}
+ #archive #prices tbody th small{white-space:nowrap}
+ #archive #prices button{font-size:15px}
+ #prices td,#prices thead th{text-align:center;padding:5px 1px}
+ #prices td{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:clamp(12px,3.65vw,16px)}
+}
+#trend{margin:12px 0;border-block:1px solid #cbbd9e;padding:10px 0}
+#archive #trend h2{margin:0 0 6px;overflow-wrap:anywhere}
+#trend div{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px;font-variant-numeric:tabular-nums}
+#archive #trend button{padding:6px;font-size:14px;font-weight:bold;border-color:currentColor}
+#archive #trend button:hover,#archive #trend button:focus-visible{background:#fff0cb}
+#trend b{margin:0 8px}
+#trend svg{display:block;width:100%;max-width:650px;margin:10px auto 0;touch-action:pan-y;cursor:crosshair;overflow:visible}
+#trend text{fill:#554b3a;font:14px Meiryo,sans-serif}
+#archive #prices+p{margin-top:8px}
+#archive .dayHeading{margin-top:14px;font-weight:bold;color:#66441f}
+#archive .day.quote{padding:6px 0;font-size:14px}
